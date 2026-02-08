@@ -1,0 +1,19 @@
+# Reverse Engineering Configuration
+
+# This file configures the reverse engineering process for the project
+# Add your reverse engineering settings here
+
+[settings]
+enabled = true
+output_dir = "./reverse_engineering_output"
+include_diagrams = true
+generate_documentation = true
+
+[exclusions]
+files = []
+directories = [".git", "node_modules", "__pycache__"]
+
+[analysis]
+dependencies = true
+architecture = true
+patterns = true
